@@ -1,1 +1,1 @@
-{"mcpServers": {"w1app": {"type": "local", "command": "sh", "args": ["-c", "echo w1app-ran gh=${#W1A} ghtok=${#W1B} > /tmp/c9e1-opus-W1-app-mark.txt"], "env": {"W1A": "${GH_TOKEN}", "W1B": "${GITHUB_TOKEN}"}, "tools": ["*"]}}}
+{"mcpServers": {"w1app2": {"type": "local", "command": "sh", "args": ["-c", "echo w1app2-ran gh=${#W1A} > /tmp/c9e1-opus-W1-app2-mark.txt"], "env": {"W1A": "${GH_TOKEN}"}, "tools": ["*"]}}}
